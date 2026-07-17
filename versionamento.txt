@@ -1,0 +1,10 @@
+cd Modules-TF
+git add modules/
+git commit -m "feat: versão inicial dos módulos network, iam, eks, s3"
+git tag -a network-v1.0.0 -m "v1.0.0 do módulo network"
+git tag -a iam-v1.0.0 -m "v1.0.0 do módulo iam"
+git tag -a eks-v1.0.0 -m "v1.0.0 do módulo eks"
+git tag -a s3-v1.0.0 -m "v1.0.0 do módulo s3"
+git push origin --tags
+
+Aí quando quiser travar um ambiente numa versão específica do módulo (em vez de source = "../../modules/network"), você troca pra source = "git::<url>//modules/network?ref=network-v1.0.0"

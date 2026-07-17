@@ -1,0 +1,16 @@
+# Pastas geradas pelo terraform init (binários de provider, cache)
+**/.terraform/
+
+# Arquivos de state (podem conter dados sensíveis, e o state real vive no backend S3)
+*.tfstate
+*.tfstate.*
+
+# Arquivo de crash do terraform, se acontecer
+crash.log
+crash.*.log
+
+# Arquivos de variáveis que podem ter segredo (opcional, ajuste conforme seu caso)
+# *.tfvars
+
+# Lock file de plan salvo localmente
+*.tfplan
